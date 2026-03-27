@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.agent4j.wechatbot.media.MediaServiceTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.043 s -- in com.agent4j.wechatbot.media.MediaServiceTest

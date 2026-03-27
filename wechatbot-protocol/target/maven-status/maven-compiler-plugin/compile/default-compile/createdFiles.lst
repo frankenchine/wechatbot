@@ -1,0 +1,13 @@
+com\agent4j\wechatbot\protocol\BotException.class
+com\agent4j\wechatbot\protocol\Model$UploadUrl.class
+com\agent4j\wechatbot\protocol\Model.class
+com\agent4j\wechatbot\protocol\Model$MessageItem.class
+com\agent4j\wechatbot\protocol\Model$QrCodeStatus.class
+com\agent4j\wechatbot\protocol\HttpWeChatBotApi.class
+com\agent4j\wechatbot\protocol\Model$QrCodeStatusResult.class
+com\agent4j\wechatbot\protocol\Model$PollResult.class
+com\agent4j\wechatbot\protocol\Model$LoginResponse.class
+com\agent4j\wechatbot\protocol\Model$QrCode.class
+com\agent4j\wechatbot\protocol\Model$IncomingMessage.class
+com\agent4j\wechatbot\protocol\WeChatBotApi.class
+com\agent4j\wechatbot\protocol\ProtocolConfig.class

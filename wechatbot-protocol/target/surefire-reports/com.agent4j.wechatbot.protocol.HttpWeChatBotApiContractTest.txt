@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.agent4j.wechatbot.protocol.HttpWeChatBotApiContractTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.192 s -- in com.agent4j.wechatbot.protocol.HttpWeChatBotApiContractTest

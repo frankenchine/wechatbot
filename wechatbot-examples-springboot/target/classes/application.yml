@@ -1,0 +1,3 @@
+wechatbot:
+  base-url: https://ilinkai.weixin.qq.com
+  auto-start: false

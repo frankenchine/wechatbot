@@ -1,0 +1,90 @@
+{
+  "groups": [
+    {
+      "name": "wechatbot",
+      "type": "com.agent4j.wechatbot.spring.WeChatBotProperties",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties"
+    },
+    {
+      "name": "wechatbot.protocol",
+      "type": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties",
+      "sourceMethod": "getProtocol()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "wechatbot.auto-start",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "wechatbot.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties",
+      "defaultValue": "https:\/\/ilinkai.weixin.qq.com"
+    },
+    {
+      "name": "wechatbot.cdn-base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties",
+      "defaultValue": "https:\/\/novac2c.cdn.weixin.qq.com\/c2c"
+    },
+    {
+      "name": "wechatbot.protocol.login-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/get_bot_qrcode?bot_type=3"
+    },
+    {
+      "name": "wechatbot.protocol.login-status-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/get_qrcode_status"
+    },
+    {
+      "name": "wechatbot.protocol.max-retries",
+      "type": "java.lang.Integer",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": 2
+    },
+    {
+      "name": "wechatbot.protocol.media-download-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/download"
+    },
+    {
+      "name": "wechatbot.protocol.media-upload-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/getuploadurl"
+    },
+    {
+      "name": "wechatbot.protocol.poll-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/getupdates"
+    },
+    {
+      "name": "wechatbot.protocol.send-text-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/sendmessage"
+    },
+    {
+      "name": "wechatbot.protocol.send-typing-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/sendtyping"
+    },
+    {
+      "name": "wechatbot.protocol.token-refresh-path",
+      "type": "java.lang.String",
+      "sourceType": "com.agent4j.wechatbot.spring.WeChatBotProperties$Protocol",
+      "defaultValue": "\/ilink\/bot\/getconfig"
+    }
+  ],
+  "hints": []
+}

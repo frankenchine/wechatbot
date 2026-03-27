@@ -1,0 +1,4 @@
+com\agent4j\wechatbot\core\MessageBuilderTest.class
+com\agent4j\wechatbot\core\WeChatBotClientTest$InMemoryStore.class
+com\agent4j\wechatbot\core\WeChatBotClientTest$FakeApi.class
+com\agent4j\wechatbot\core\WeChatBotClientTest.class

@@ -1,0 +1,8 @@
+com\agent4j\wechatbot\core\MessageHandler.class
+com\agent4j\wechatbot\core\MessageBuilder.class
+com\agent4j\wechatbot\core\login\LoginState.class
+com\agent4j\wechatbot\core\PollService.class
+com\agent4j\wechatbot\core\login\LoginState$Status.class
+com\agent4j\wechatbot\core\MessageService.class
+com\agent4j\wechatbot\core\WeChatBotClient$1.class
+com\agent4j\wechatbot\core\WeChatBotClient.class

@@ -1,0 +1,7 @@
+com\agent4j\wechatbot\spring\WeChatBotAutoConfiguration.class
+com\agent4j\wechatbot\spring\WeChatBotLoginService.class
+com\agent4j\wechatbot\spring\WeChatBotOperations.class
+com\agent4j\wechatbot\spring\WeChatBotLoginController.class
+com\agent4j\wechatbot\spring\WeChatBotProperties$Protocol.class
+META-INF\spring-configuration-metadata.json
+com\agent4j\wechatbot\spring\WeChatBotProperties.class
