@@ -1,7 +1,6 @@
 # WeChatBot Java SDK
 
-微信 iLink Bot 的 Java 多模块 SDK（Spring Boot 友好），整体能力与多语言参考实现保持一致：  
-[corespeed-io/wechatbot](https://github.com/corespeed-io/wechatbot/tree/main)
+微信 iLink Bot 的 Java 多模块 SDK（Spring Boot 友好）
 
 会话/凭证默认持久化路径：`~/.wechatbot/java-session-state.json`（Windows 对应 `%USERPROFILE%\.wechatbot\java-session-state.json`）
 
@@ -120,6 +119,8 @@ graph TD
     G --> I["Session Store"]
 ```
 
+
+
 ## TradingAgents-Ashare 接入方案（已落地）
 
 `D:\AI\trandingAgents-ashare` 已完成微信接入，建议按以下方式复用：
@@ -209,9 +210,9 @@ byte[] plain = ops.downloadAndDecrypt(message.items().get(0));
 
 ## 常见问题
 
-- **`BotException: QR code expired`**：二维码过期后 SDK 会自动重新拉取并继续轮询；若长时间未确认会抛出 `Login timeout`。
+- `**BotException: QR code expired**`：二维码过期后 SDK 会自动重新拉取并继续轮询；若长时间未确认会抛出 `Login timeout`。
 - **启动时没看到二维码**：可能命中会话恢复，这是正常行为。需要强制扫码时，设置 `wechatbot.force-relogin=true` 或删除本地会话文件。
-- **`auto-start=true` 时无法立即看到登录状态**：可通过 `GET /wechatbot/qrcode` 或 `POST /wechatbot/login/start` 主动触发并查看二维码 URL。
+- `**auto-start=true` 时无法立即看到登录状态**：可通过 `GET /wechatbot/qrcode` 或 `POST /wechatbot/login/start` 主动触发并查看二维码 URL。
 
 ## 构建
 
